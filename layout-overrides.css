@@ -1,0 +1,107 @@
+.brand-avatar {
+  width: 42px;
+  height: 42px;
+  display: block;
+  flex: none;
+  object-fit: cover;
+  object-position: center 32%;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+}
+
+.hero-visual {
+  display: flex;
+  height: auto;
+  min-height: 0;
+  padding: 24px 0 12px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  transform: none;
+  overflow-x: clip;
+}
+
+.profile-frame {
+  width: min(310px, 100%);
+}
+
+.terminal-card {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  width: min(340px, 100%);
+  transform: none;
+}
+
+.visual-badges {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.visual-badges .float-chip {
+  position: static;
+  transform: none;
+}
+
+.video-note video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.video-note .text-link {
+  display: inline-flex;
+  margin-top: 14px;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.contact-details .social-links a {
+  color: var(--green);
+  transition: color 0.2s ease;
+}
+
+.contact-details .social-links a:hover {
+  color: var(--text);
+}
+
+@media (max-width: 720px) {
+  .hero-visual {
+    margin-top: 25px;
+    padding-top: 12px;
+    gap: 16px;
+  }
+
+  .profile-frame {
+    width: min(265px, 100%);
+  }
+
+  .terminal-card {
+    width: min(340px, 100%);
+  }
+
+  .visual-badges {
+    padding: 0 6px;
+  }
+
+  .video-note video {
+    max-height: 320px;
+  }
+}
+
+@media (max-width: 390px) {
+  .profile-frame {
+    width: min(235px, 100%);
+  }
+}
